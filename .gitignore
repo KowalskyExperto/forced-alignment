@@ -1,0 +1,6 @@
+# Entorno virtual de Python
+venv/
+
+# Archivos de audio y resultados JSON
+*.flac
+*.json
